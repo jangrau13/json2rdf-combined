@@ -1,0 +1,8 @@
+[project]
+name = "json2rdf-web"
+version = "0.1.0"
+description = "Web server for browser-based JSON to RDF conversion via WASM"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0.0",
+]

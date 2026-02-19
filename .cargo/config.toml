@@ -1,0 +1,3 @@
+# Configuration for WASM builds
+# Note: Atomics/threading support is optional and only needed for document-extraction-threaded feature
+# For basic WASM builds, no special flags are needed
